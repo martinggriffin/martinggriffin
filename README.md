@@ -1,16 +1,16 @@
 # Martin Griffin
 
-MBA · FCA · FCT · MCIOB · United Kingdom · [LinkedIn](https://www.linkedin.com/in/martin-griffin-811b0728)
+United Kingdom · [LinkedIn](https://www.linkedin.com/in/martin-griffin-811b0728)
 
-Finance and business executive with circa 30 years' experience across treasury, capital markets, and the funding and delivery of real estate projects in the UK, Europe and the Middle East. Applying AI and machine learning to real estate investment, development and finance, alongside the Henley MSc and AI programmes at Imperial, MIT Sloan and Oxford Saïd.
+Finance and business executive with circa 30 years' experience across treasury, capital markets, and the funding and delivery of real estate projects in the UK, Europe and the Middle East. Applying AI and machine learning to real estate investment, development and finance.
 
 ## Applied AI and real estate research
 
-- **Imperial capstone:** how rising gilt yields repriced UK REITs, using structural break and cointegration tests, machine learning classifiers and portfolio optimisation; now extending it to global listed real estate and UK listed housebuilders.
+- **Gilt yields and UK REITs:** how rising gilt yields repriced UK REITs, using structural break and cointegration tests, machine learning classifiers and portfolio optimisation; now extending it to global listed real estate and UK listed housebuilders.
 - **Bias in development data:** how headline prices, rents, cost plans and programmes run optimistic, why equity is the most exposed position, followed by mezzanine and senior debt, and where machine learning can check submissions and forecast cost to complete and covenant headroom as ranges.
 - **Office space under uncertain headcount:** how much to lease, hold as options or relet across regions, with a Python model that phases space and capital across the estate.
 - **AI-enabled finance at British Land:** reporting, investment papers, rental income and treasury, with a Python prototype that ranks service charge invoice exceptions, using test data.
-- **MIT Sloan AI adoption:** how AI can improve the investment and capital allocation workflow on a giga-project, and the governance needed before it is relied on.
+- **AI adoption on a giga-project:** how AI can improve the investment and capital allocation workflow, and the governance needed before it is relied on.
 
 ## Repositories
 

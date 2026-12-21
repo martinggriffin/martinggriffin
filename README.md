@@ -2,7 +2,7 @@
 
 MBA · FCA · FCT · MCIOB · United Kingdom · [LinkedIn](https://www.linkedin.com/in/martin-griffin-811b0728)
 
-Finance executive with about 30 years in treasury, capital markets and real estate finance in the UK, Europe and the Middle East. My current research uses statistics and machine learning on listed real estate, government bond yields and development finance, alongside the Henley MSc in Real Estate Investment and Finance and the Imperial Machine Learning and AI certificate.
+Finance and business executive with about 30 years in treasury, capital markets and real estate finance in the UK, Europe and the Middle East. My current research uses statistics and machine learning on listed real estate, government bond yields and development finance, alongside the Henley MSc in Real Estate Investment and Finance and the Imperial Machine Learning and AI certificate.
 
 ## Current research
 
@@ -20,30 +20,32 @@ Finance executive with about 30 years in treasury, capital markets and real esta
 
 ## Experience
 
-| Period | Role | Organisation |
-|---|---|---|
-| 2024–2025 | Director, Head of Business and Investments | NEOM Magna, Saudi Arabia |
-| 2021–2024 | Regional Finance Director | NEOM Magna, Saudi Arabia |
-| 2020–2021 | Finance Director | Fairhomes Group, Gibraltar |
-| 2016–2019 | Commercial Director | Prosperity Developments, Birmingham |
-| 2015–2016 | Property Lending Director | BLG Development Finance |
-| 2011–2015 | Corporate Finance Director (contract) | Energy and property projects, UK, Ireland and Italy |
-| 2008–2011 | Corporate Finance Director | RECAP Corporate Finance, UK and Middle East |
-| 2007–2008 | Corporate Finance Director | Dawnay Day, London |
-| 2004–2007 | Finance Director | Lansdowne Real Estate Developments |
-| 2001–2003 | Senior Treasury and Finance Manager | Barclays |
-| 1997–2001 | Vice President, Treasury | Merrill Lynch Europe |
-| 1994–1997 | Audit and corporate finance | PwC, London |
+- **2021–2025:** NEOM Magna, Saudi Arabia. Head of Business and Investments; Regional Finance Director.
+- **2008–2021:** Real estate development and finance. Finance, commercial and corporate finance director roles in the UK, Gibraltar, Ireland and the Middle East.
+- **1994–2008:** Banking and treasury. Merrill Lynch (VP Treasury), Barclays, Dawnay Day and PwC.
 
-## Education and qualifications
+## Education
 
-- MBA, Imperial College Business School (2024)
-- MSc Real Estate Investment and Finance, Henley Business School (in progress)
-- Professional Certificate in Machine Learning and AI, Imperial (in progress)
-- Professional Certificate in Data Analytics, Imperial (2026)
-- Chief Data and AI Officer Programme, Imperial (in progress)
-- AI programmes at Oxford Saïd and MIT Sloan (2026)
-- Fellow, Chartered Accountants Ireland (FCA); Fellow, Association of Corporate Treasurers (FCT); Member, Chartered Institute of Building (MCIOB)
+- MBA, Imperial College Business School, Upper Merit (2024)
+- MSc Real Estate Investment and Finance, Henley Business School, University of Reading (three modules remaining)
+
+## AI and data programmes
+
+- Professional Certificate in Machine Learning and Artificial Intelligence, Imperial College Business School (in progress)
+- Chief Data and AI Officer Programme, Imperial College Business School (completing Q1 2027)
+- Professional Certificate in Data Analytics, Imperial College Business School (2026)
+- AI for Business Transformation: Generative AI, Agentic AI and Beyond, Imperial College (2026)
+- Oxford Artificial Intelligence Programme, Saïd Business School (2026)
+- Oxford Programme in Strategic Analysis and Decision Making with AI, Saïd Business School (2026)
+- AI Adoption: Driving Business Value and Impact, MIT Sloan (2026)
+
+## Professional qualifications
+
+- Fellow, Chartered Accountants Ireland (FCA 2010; ACA 1999)
+- Fellow, Association of Corporate Treasurers (FCT 2025; AMCT 1998)
+- Member, Chartered Institute of Building (MCIOB 2021)
+- Diploma in Corporate Treasury, Association of Corporate Treasurers (1999)
+- Diploma in Construction Contract Management, College of Contract Management (2021)
 
 ## Tools
 

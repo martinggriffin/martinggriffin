@@ -2,7 +2,7 @@
 
 United Kingdom · [LinkedIn](https://www.linkedin.com/in/martin-griffin-811b0728)
 
-Finance and business executive with circa 30 years' experience across treasury, capital markets, and the funding and delivery of real estate projects in the UK, Europe and the Middle East. Applying AI and machine learning to real estate investment, development and finance.
+Professional background in finance and real estate. My current research applies machine learning to real estate investment, development and finance.
 
 ## Applied AI and real estate research
 
@@ -24,8 +24,10 @@ Finance and business executive with circa 30 years' experience across treasury, 
 
 | Repository | What it holds |
 |---|---|
-| [bbo-capstone-global-reits](https://github.com/martinggriffin/bbo-capstone-global-reits) | Imperial Machine Learning and AI capstone. Stage 1: UK and global REITs against government bond yields. Stage 2: black-box optimisation. |
-| [UK-REIT-Data-Analytics-Portfolio](https://github.com/martinggriffin/UK-REIT-Data-Analytics-Portfolio) | Imperial Data Analytics capstone: UK listed property after the rate reset. |
+| [bbo-capstone-global-reits](https://github.com/martinggriffin/bbo-capstone-global-reits) | Ongoing Imperial Machine Learning and AI capstone. Stage 1: UK and global REITs against government bond yields. Stage 2: black-box optimisation. |
+| [UK-REIT-Data-Analytics-Portfolio](https://github.com/martinggriffin/UK-REIT-Data-Analytics-Portfolio) | Earlier Imperial Data Analytics research: UK listed property after the rate reset. |
+
+Research authorship and AI use for the current machine learning capstone: [How this work was produced](https://github.com/martingriffin/bbo-capstone-global-reits/blob/main/README.md#10-how-this-work-was-produced).
 
 ## Experience
 
@@ -43,7 +45,7 @@ Finance and business executive with circa 30 years' experience across treasury, 
 
 - Master of Business Administration (MBA), Imperial College Business School, Upper Merit (2023–2024)
 
-- MSc Real Estate Investment and Finance, Henley Business School, University of Reading (completing; three modules remaining)
+- MSc Real Estate Finance and Investment, University of Reading (in progress)
 
 - Chief Data and AI Officer Program, Imperial College Business School (completing Q1 2027)
 
